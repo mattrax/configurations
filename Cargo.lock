@@ -14,7 +14,7 @@ dependencies = [
 [[package]]
 name = "android-dm-policy"
 version = "0.0.0"
-source = "git+https://github.com/mattrax/Mattrax?rev=aadd6264959deb1950e7c03c7f388b509e98e659#aadd6264959deb1950e7c03c7f388b509e98e659"
+source = "git+https://github.com/mattrax/Mattrax?rev=017c44303d492e55d77b201c56132c95e595ad7a#017c44303d492e55d77b201c56132c95e595ad7a"
 dependencies = [
  "mttx-domain",
  "serde",
@@ -265,7 +265,7 @@ checksum = "4566d79b1fa17cb1520b5ec00f8d8865b2121b8e2e27a6ebbac504f45d86eb36"
 [[package]]
 name = "mttx-definitions"
 version = "0.0.0"
-source = "git+https://github.com/mattrax/Mattrax?rev=aadd6264959deb1950e7c03c7f388b509e98e659#aadd6264959deb1950e7c03c7f388b509e98e659"
+source = "git+https://github.com/mattrax/Mattrax?rev=017c44303d492e55d77b201c56132c95e595ad7a#017c44303d492e55d77b201c56132c95e595ad7a"
 dependencies = [
  "mttx-source",
  "regex",
@@ -278,7 +278,7 @@ dependencies = [
 [[package]]
 name = "mttx-domain"
 version = "0.0.0"
-source = "git+https://github.com/mattrax/Mattrax?rev=aadd6264959deb1950e7c03c7f388b509e98e659#aadd6264959deb1950e7c03c7f388b509e98e659"
+source = "git+https://github.com/mattrax/Mattrax?rev=017c44303d492e55d77b201c56132c95e595ad7a#017c44303d492e55d77b201c56132c95e595ad7a"
 dependencies = [
  "mttx-machine",
  "rand",
@@ -291,7 +291,7 @@ dependencies = [
 [[package]]
 name = "mttx-machine"
 version = "0.0.0"
-source = "git+https://github.com/mattrax/Mattrax?rev=aadd6264959deb1950e7c03c7f388b509e98e659#aadd6264959deb1950e7c03c7f388b509e98e659"
+source = "git+https://github.com/mattrax/Mattrax?rev=017c44303d492e55d77b201c56132c95e595ad7a#017c44303d492e55d77b201c56132c95e595ad7a"
 dependencies = [
  "mttx-machine-derive",
  "time",
@@ -300,7 +300,7 @@ dependencies = [
 [[package]]
 name = "mttx-machine-derive"
 version = "0.0.0"
-source = "git+https://github.com/mattrax/Mattrax?rev=aadd6264959deb1950e7c03c7f388b509e98e659#aadd6264959deb1950e7c03c7f388b509e98e659"
+source = "git+https://github.com/mattrax/Mattrax?rev=017c44303d492e55d77b201c56132c95e595ad7a#017c44303d492e55d77b201c56132c95e595ad7a"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -310,7 +310,7 @@ dependencies = [
 [[package]]
 name = "mttx-source"
 version = "0.0.0"
-source = "git+https://github.com/mattrax/Mattrax?rev=aadd6264959deb1950e7c03c7f388b509e98e659#aadd6264959deb1950e7c03c7f388b509e98e659"
+source = "git+https://github.com/mattrax/Mattrax?rev=017c44303d492e55d77b201c56132c95e595ad7a#017c44303d492e55d77b201c56132c95e595ad7a"
 dependencies = [
  "annotate-snippets",
  "mttx-domain",

@@ -9,7 +9,7 @@ publish = false
 workspace = true
 
 [dependencies]
-android-dm-policy = { git = "https://github.com/mattrax/Mattrax", rev = "017c4430, default-features = false }
+android-dm-policy = { git = "https://github.com/mattrax/Mattrax", rev = "017c44303d492e55d77b201c56132c95e595ad7a", default-features = false }
 mttx-definitions = { git = "https://github.com/mattrax/Mattrax", rev = "017c44303d492e55d77b201c56132c95e595ad7a" }
 roxmltree = "0.20"
 serde = { version = "1", features = ["derive"] }
