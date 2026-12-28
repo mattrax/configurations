@@ -1,0 +1,25 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  definitions:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+      - uses: actions/cache@v4
+        with:
+          path: .upstream
+          key: upstream-${{ hashFiles('upstream.toml') }}
+      - name: Regenerate definitions
+        run: cargo run --locked -p importers -- all
+      - name: Generated definitions are committed
+        run: git diff --exit-code -- definitions
+      - name: Bundle
+        run: cargo run --locked -p importers -- bundle definitions.json
+      - run: cargo clippy --locked -p importers -- -D warnings

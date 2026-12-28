@@ -1,0 +1,19 @@
+Mattrax Configurations includes data derived from these upstream sources.
+
+Apple device management (https://github.com/apple/device-management)
+  Copyright © 2022-2026 Apple Inc. Licensed under the MIT License.
+  Used for definitions/apple/.
+
+Chromium policy templates (https://github.com/chromium/chromium)
+  Copyright 2015 The Chromium Authors. Licensed under the BSD 3-Clause License.
+  Used for definitions/apps/chrome/.
+
+Microsoft configuration service provider DDF v2 files
+  (https://learn.microsoft.com/windows/client-management/mdm/configuration-service-provider-ddf)
+  Published by Microsoft without a stated license. Only their structure (node
+  paths, formats, access types, allowed values, OS builds and editions) is
+  used for definitions/windows/; descriptions are not copied, and each
+  definition links to Microsoft's documentation instead.
+
+The Mattrax Android agent's setting registry (https://github.com/mattrax/Mattrax)
+  Used for definitions/android/.

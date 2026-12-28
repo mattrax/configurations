@@ -1,0 +1,19 @@
+[package]
+name = "importers"
+description = "Turns upstream platform and app data into Mattrax definitions"
+version.workspace = true
+edition.workspace = true
+publish = false
+
+[lints]
+workspace = true
+
+[dependencies]
+android-dm-policy = { git = "https://github.com/mattrax/Mattrax", rev = "aadd6264959deb1950e7c03c7f388b509e98e659", default-features = false }
+mttx-definitions = { git = "https://github.com/mattrax/Mattrax", rev = "aadd6264959deb1950e7c03c7f388b509e98e659" }
+roxmltree = "0.20"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+serde_norway = "0.9"
+sha2 = "0.10"
+toml = "0.9"

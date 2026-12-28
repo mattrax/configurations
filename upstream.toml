@@ -1,0 +1,18 @@
+# Every upstream source the importers read, pinned to an exact version.
+# Bump a pin, run `cargo run -p importers -- all` and review the diff.
+
+[apple]
+repository = "https://github.com/apple/device-management"
+rev = "4247d8083a5d86f9e10df303ba5f60d7e5f48f3c"
+
+[windows]
+url = "https://download.microsoft.com/download/015bd9f5-9cca-4821-8a85-a4c5f9a5d0f2/DDFv2Feb2026.zip"
+sha256 = "bf667d895af4a8c8ab5a31065ce0e28ea2f8b649c4dc416f452f62fd1c42ff14"
+# Microsoft publishes the DDF files without a license, so only their structure
+# is imported and each definition links to Microsoft's documentation.
+descriptions = false
+
+[chrome]
+repository = "https://github.com/chromium/chromium"
+rev = "149.0.7827.238"
+path = "components/policy/resources/templates/policy_definitions"

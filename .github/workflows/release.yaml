@@ -1,0 +1,28 @@
+name: Release
+
+on:
+  push:
+    tags: ["v*.*.*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+      - name: Tag matches the manifest version
+        run: |
+          version=$(sed -n 's/^version: *//p' definitions/definitions.yaml)
+          test "v$version" = "$GITHUB_REF_NAME" || { echo "tag $GITHUB_REF_NAME doesn't match definitions.yaml version $version"; exit 1; }
+      - name: Bundle
+        run: cargo run --locked -p importers -- bundle definitions.json
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sha256sum definitions.json > definitions.json.sha256
+          gh release create "$GITHUB_REF_NAME" definitions.json definitions.json.sha256 --title "$GITHUB_REF_NAME" --generate-notes
