@@ -11,7 +11,7 @@ jobs:
   release:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - uses: dtolnay/rust-toolchain@stable
       - uses: Swatinem/rust-cache@v2
       - name: Tag matches the manifest version
@@ -25,4 +25,6 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           sha256sum definitions.json > definitions.json.sha256
-          gh release create "$GITHUB_REF_NAME" definitions.json definitions.json.sha256 --title "$GITHUB_REF_NAME" --generate-notes
+          prerelease=""
+          case "$GITHUB_REF_NAME" in *-*) prerelease="--prerelease" ;; esac
+          gh release create "$GITHUB_REF_NAME" definitions.json definitions.json.sha256 --title "$GITHUB_REF_NAME" --generate-notes $prerelease
